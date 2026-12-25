@@ -187,7 +187,7 @@ async function createServer() {
     res.setHeader('Cache-Control', 'public, max-age=300');
     res.json({
       url: origin,
-      name: 'Aquisition',
+      name: 'Acquisition',
       iconUrl: `${origin}/assets/logo.png`,
       termsOfUseUrl: origin,
       privacyPolicyUrl: origin,
@@ -1293,7 +1293,7 @@ async function createServer() {
 
   app.listen(PORT, HOST, () => {
     console.log(
-      `[Aquisition] Server listening on http://${HOST}:${PORT} (${IS_PROD ? 'production' : 'dev'}) | ` +
+      `[Acquisition] Server listening on http://${HOST}:${PORT} (${IS_PROD ? 'production' : 'dev'}) | ` +
         `MARKETAPP_API_TOKEN=${isMarketappConfigured() ? 'SET' : 'MISSING'} | ` +
         `BOT_TOKEN=${isBotTokenConfigured() ? 'SET' : 'MISSING'} | ` +
         `FEE_WALLET=${process.env.FEE_WALLET?.trim() ? 'SET' : 'MISSING'}`

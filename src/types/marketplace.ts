@@ -10,7 +10,7 @@ export type MarketSubTab =
 
 export type SaleType = 'for_sale' | 'for_rent' | 'for_auction' | 'not_for_sale';
 export type GiftOriginType = 'onchain' | 'offchain';
-export type MarketplaceSource = 'Aquisition' | 'Marketapp' | 'MRKT' | 'Fragment' | 'Tonnel';
+export type MarketplaceSource = 'Acquisition' | 'Marketapp' | 'MRKT' | 'Fragment' | 'Tonnel';
 export type CurrencyCode = 'TON' | 'GRAM' | 'USDT' | 'USDC';
 
 export type SortOption =

@@ -24,7 +24,7 @@ export class ErrorBoundary extends Component<Props, State> {
   }
 
   componentDidCatch(error: Error, info: ErrorInfo) {
-    console.error('Aquisition ErrorBoundary caught:', error, info);
+    console.error('Acquisition ErrorBoundary caught:', error, info);
   }
 
   handleReset = () => {

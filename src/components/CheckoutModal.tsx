@@ -140,7 +140,7 @@ export const CheckoutModal: React.FC = () => {
           </div>
 
           <div className="flex justify-between">
-            <span className="text-[#8E8E93]">Aquisition Fee (2%)</span>
+            <span className="text-[#8E8E93]">Acquisition Fee (2%)</span>
             <span className="font-semibold text-[#5EA1FF] tabular-nums">
               +{formatCryptoPrice(breakdown.platformFee)} {breakdown.currency}
             </span>
@@ -173,7 +173,7 @@ export const CheckoutModal: React.FC = () => {
         <div className="flex items-start gap-2 text-xs text-[#8E8E93] px-1">
           <ShieldCheck size={15} className="text-emerald-400 shrink-0 mt-0.5" />
           <span>
-            The 2% Aquisition fee is split atomically inside the same TON
+            The 2% Acquisition fee is split atomically inside the same TON
             transaction to the verified protocol fee wallet.
           </span>
         </div>

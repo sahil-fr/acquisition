@@ -127,7 +127,7 @@ export async function notifyBuyer(
 async function formatPricesMessage(): Promise<string> {
   const p = await getPricing();
   return [
-    `<b>💰 Current Aquisition Prices</b>`,
+    `<b>💰 Current Acquisition Prices</b>`,
     ``,
     `• Stars (per 1): <code>$${p.starPriceUsd}</code> (100 Stars = $${(p.starPriceUsd * 100).toFixed(2)})`,
     `• Premium 3 months: <code>$${p.premium3Usd}</code>`,
@@ -244,7 +244,7 @@ export async function handleTelegramWebhookUpdate(update: TelegramUpdate): Promi
           `Order ID: <code>${escapeHtml(res.order.orderId)}</code>`,
           `Product: ${escapeHtml(itemText)}`,
           `Recipient: ${escapeHtml(res.order.recipient)}`,
-          `Thank you for using Aquisition!`,
+          `Thank you for using Acquisition!`,
         ].join('\n')
       );
       return;

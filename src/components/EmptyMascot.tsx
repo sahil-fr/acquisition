@@ -26,7 +26,7 @@ export const EmptyMascot: React.FC<EmptyMascotProps> = ({
             <div className="w-full h-full rounded-full bg-[#16181F] border border-white/15 flex items-center justify-center overflow-hidden p-3">
               <img
                 src="/assets/logo.png"
-                alt="Aquisition"
+                alt="Acquisition"
                 className="w-full h-full object-contain rounded-xl drop-shadow"
               />
             </div>

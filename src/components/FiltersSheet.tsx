@@ -206,7 +206,7 @@ export const FiltersSheet: React.FC = () => {
             {openSections.marketplace && (
               <div className="mt-3 flex flex-wrap gap-2">
                 {(
-                  ['Aquisition', 'Marketapp', 'MRKT', 'Fragment', 'Tonnel'] as MarketplaceSource[]
+                  ['Acquisition', 'Marketapp', 'MRKT', 'Fragment', 'Tonnel'] as MarketplaceSource[]
                 ).map((m) => {
                   const active = draft.marketplaces.includes(m);
                   return (

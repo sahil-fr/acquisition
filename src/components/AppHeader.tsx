@@ -17,7 +17,7 @@ export const AppHeader: React.FC = () => {
   return (
     <header className="sticky top-0 z-40 bg-[#121212]/95 backdrop-blur-md border-b border-white/[0.06] pt-safe">
       <div className="max-w-6xl mx-auto px-3 sm:px-5 h-14 flex items-center justify-between gap-2">
-        {/* Left: Logo to the LEFT of "Aquisition" (no Back button on home page) */}
+        {/* Left: Logo to the LEFT of "Acquisition" (no Back button on home page) */}
         <button
           type="button"
           onClick={() => {
@@ -29,12 +29,12 @@ export const AppHeader: React.FC = () => {
         >
           <img
             src="/assets/logo.png"
-            alt="Aquisition logo"
+            alt="Acquisition logo"
             referrerPolicy="no-referrer"
             className="w-8 h-8 rounded-lg object-cover ring-1 ring-white/15"
           />
           <span className="text-[18px] font-bold tracking-tight text-white whitespace-nowrap">
-            Aquisition
+            Acquisition
           </span>
         </button>
 

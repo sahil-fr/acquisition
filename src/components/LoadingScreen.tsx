@@ -74,7 +74,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
         background:
           'radial-gradient(circle at 50% 42%, #192642 0%, #121212 64%, #0B0B0D 100%)',
       }}
-      aria-label="Loading Aquisition"
+      aria-label="Loading Acquisition"
     >
       <div className="relative flex items-center justify-center">
         {/* Soft pulsing glow */}
@@ -100,7 +100,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
         {/* Centered 120px circular logo */}
         <img
           src="/assets/logo.png"
-          alt="Aquisition"
+          alt="Acquisition"
           referrerPolicy="no-referrer"
           className="absolute w-[120px] h-[120px] rounded-full object-cover shadow-2xl border border-white/10"
         />
@@ -108,7 +108,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
 
       {/* App Name fading in below */}
       <h1 className="mt-7 text-2xl font-bold tracking-tight text-white animate-[fadeIn_0.6s_ease-out_forwards]">
-        Aquisition
+        Acquisition
       </h1>
       <p className="mt-1.5 text-xs text-[#8E8E93] font-medium tracking-wide">
         Telegram Gifts, Usernames & Numbers

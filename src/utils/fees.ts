@@ -1,6 +1,6 @@
 import { CheckoutBreakdown, CurrencyCode } from '../types/marketplace';
 
-export const PLATFORM_FEE_RATE = 0.02; // 2% Aquisition platform fee
+export const PLATFORM_FEE_RATE = 0.02; // 2% Acquisition platform fee
 export const TON_USD_RATE = 0.745; // Reference conversion for display
 export const USDT_TON_RATE = 1.3426; // 1 USDT ≈ 1.3426 TON/GRAM
 export const NETWORK_FEE_TON = 0.1;
@@ -17,7 +17,7 @@ export function toUsd(amount: number, currency: CurrencyCode): number {
 }
 
 /**
- * Computes transparent checkout breakdown with 2% Aquisition platform fee + network fee.
+ * Computes transparent checkout breakdown with 2% Acquisition platform fee + network fee.
  * In Phase 2, the authoritative fee split to FEE_WALLET is computed server-side inside
  * the TON transaction builder and never trusted from the client.
  */

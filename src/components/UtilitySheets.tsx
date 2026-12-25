@@ -88,11 +88,11 @@ export const UtilitySheets: React.FC = () => {
           <div className="flex items-center gap-2.5">
             <img
               src="/assets/logo.png"
-              alt="Aquisition"
+              alt="Acquisition"
               referrerPolicy="no-referrer"
               className="w-8 h-8 rounded-lg object-cover"
             />
-            <span className="text-lg font-bold text-white">Aquisition</span>
+            <span className="text-lg font-bold text-white">Acquisition</span>
           </div>
           <button
             type="button"
@@ -118,7 +118,7 @@ export const UtilitySheets: React.FC = () => {
           <button
             type="button"
             onClick={() => {
-              pushToast('2% Aquisition Fee splits transparently on-chain at checkout', 'info');
+              pushToast('2% Acquisition Fee splits transparently on-chain at checkout', 'info');
               setActiveSheet('none');
             }}
             className="w-full p-3.5 flex items-center justify-between text-sm text-white hover:bg-white/[0.03]"

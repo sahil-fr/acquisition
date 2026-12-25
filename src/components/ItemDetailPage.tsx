@@ -201,7 +201,7 @@ export const ItemDetailPage: React.FC<ItemDetailPageProps> = ({ item }) => {
   const handleShare = () => {
     hapticImpact('light');
     const shareUrl = window.location.href;
-    const shareText = `Rent ${title} on Aquisition`;
+    const shareText = `Rent ${title} on Acquisition`;
     const tgShareUrl = `https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(shareText)}`;
 
     const tgWebApp = window.Telegram?.WebApp as
@@ -464,7 +464,7 @@ export const ItemDetailPage: React.FC<ItemDetailPageProps> = ({ item }) => {
 
           {/* Network Fee Note */}
           <p className="text-xs text-[#8E8E93] text-center leading-relaxed px-2">
-            Total includes the 2% Aquisition fee. A small refundable TON network gas
+            Total includes the 2% Acquisition fee. A small refundable TON network gas
             amount is attached by your wallet at signing.
           </p>
         </div>
@@ -731,7 +731,7 @@ export const ItemDetailPage: React.FC<ItemDetailPageProps> = ({ item }) => {
               </button>
             </div>
             <div className="flex justify-between items-center gap-2 min-w-0">
-              <span className="text-[#8E8E93] shrink-0">Aquisition Fee</span>
+              <span className="text-[#8E8E93] shrink-0">Acquisition Fee</span>
               <span className="font-semibold text-white min-w-0 text-right">2.00%</span>
             </div>
             <div className="flex justify-between items-center gap-2 min-w-0">

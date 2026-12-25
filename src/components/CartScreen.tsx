@@ -143,7 +143,7 @@ export const CartScreen: React.FC = () => {
           </span>
         </div>
         <div className="flex justify-between">
-          <span className="text-[#8E8E93]">Aquisition Fee (2%)</span>
+          <span className="text-[#8E8E93]">Acquisition Fee (2%)</span>
           <span className="font-semibold text-white tabular-nums">
             {formatCryptoPrice(breakdown.platformFee)} {breakdown.currency}
           </span>

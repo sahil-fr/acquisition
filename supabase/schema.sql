@@ -1,4 +1,4 @@
--- Aquisition Stars & Premium Backend Schema (Supabase Postgres)
+-- Acquisition Stars & Premium Backend Schema (Supabase Postgres)
 -- Run this in Supabase SQL Editor.
 -- Security: Row Level Security (RLS) is ENABLED with NO public policies.
 -- Only the backend using SUPABASE_SERVICE_ROLE_KEY can read or write these tables.
