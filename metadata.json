@@ -1,0 +1,6 @@
+{
+  "name": "Aquisition",
+  "description": "Telegram Mini App marketplace to buy and rent Telegram Gifts, Usernames, and Anonymous Numbers on TON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
